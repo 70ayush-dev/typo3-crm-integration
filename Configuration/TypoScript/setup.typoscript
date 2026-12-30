@@ -1,0 +1,15 @@
+# TYPO3 CRM Integration - TypoScript setup
+
+plugin.tx_typo3crmintegration {
+    settings {
+        storagePid = {$plugin.tx_typo3crmintegration.settings.storagePid}
+        defaultSource = {$plugin.tx_typo3crmintegration.settings.defaultSource}
+    }
+    persistence {
+        storagePid = {$plugin.tx_typo3crmintegration.settings.storagePid}
+    }
+}
+
+# Example: expose a JSON endpoint via a page type is NOT needed for
+# webhooks - the PSR-15 middleware answers POST /crm/webhook before
+# page rendering (see Configuration/RequestMiddlewares.php).

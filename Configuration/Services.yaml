@@ -1,0 +1,36 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Ayush404\Typo3CrmIntegration\:
+    resource: '../Classes/*'
+    exclude:
+      - '../Classes/Domain/Model/*'
+
+  # The scheduler task and its field provider are instantiated by
+  # EXT:scheduler, not by the container.
+  Ayush404\Typo3CrmIntegration\Task\SyncLeadsTask:
+    autowire: false
+    autoconfigure: false
+    public: true
+
+  Ayush404\Typo3CrmIntegration\Task\SyncLeadsTaskAdditionalFieldProvider:
+    autowire: false
+    autoconfigure: false
+    public: true
+
+  # Interface -> implementation binding for the CRM client.
+  # Swap this for a mock in tests or a provider-specific client.
+  Ayush404\Typo3CrmIntegration\Service\CrmClientInterface:
+    alias: Ayush404\Typo3CrmIntegration\Service\CrmClient
+    public: true
+
+  # Services fetched via GeneralUtility::makeInstance() (scheduler
+  # task) must be public.
+  Ayush404\Typo3CrmIntegration\Service\LeadSyncService:
+    public: true
+
+  Ayush404\Typo3CrmIntegration\Domain\Repository\LeadRepository:
+    public: true

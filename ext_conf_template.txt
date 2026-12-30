@@ -1,0 +1,12 @@
+# cat=basic; type=boolean; label=Enable webhook endpoint (POST /crm/webhook)
+enableWebhook = 1
+
+# cat=basic; type=int+; label=Default scheduler batch size (leads per run)
+syncBatchSize = 50
+
+# cat=basic; type=int+; label=Max sync attempts per lead before giving up
+maxAttempts = 5
+
+# NOTE: CRM_API_BASE_URL, CRM_API_KEY, CRM_WEBHOOK_SECRET and
+# CRM_PROVIDER are environment variables on purpose. Secrets must
+# not be stored in the TYPO3 backend / LocalConfiguration.
