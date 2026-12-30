@@ -1,1 +1,68 @@
-{"authors":[{"homepage":"https://ayush404.in","name":"Ayush Singh"}],"autoload":{"psr-4":{"Ayush404\\Typo3CrmIntegration\\":"Classes/"}},"autoload-dev":{"psr-4":{"Ayush404\\Typo3CrmIntegration\\Tests\\":"Tests/"}},"config":{"sort-packages":true},"description":"TYPO3 CRM integration (CRM-Schnittstelle) example extension: sync form leads to a generic REST CRM (HubSpot / Salesforce patterns), HMAC-verified webhooks, scheduler retry queue. GDPR-conscious: consent gate, no secrets in code, no PII in logs.","extra":{"typo3/cms":{"extension-key":"typo3_crm_integration"}},"homepage":"https://ayush404.in/lab/typo3-crm-integration/","keywords":["typo3","typo3-cms-extension","crm","crm-integration","schnittstelle","hubspot","salesforce","webhook","lead-sync","gdpr"],"license":"MIT","name":"ayush404/typo3-crm-integration","require":{"php":"^8.1","psr/http-message":"^1.0 || ^2.0","psr/http-server-handler":"^1.0","psr/http-server-middleware":"^1.0","psr/log":"^1.1 || ^2.0 || ^3.0","typo3/cms-core":"^11.5 || ^12.4 || ^13.4 || ^14.0","typo3/cms-extbase":"^11.5 || ^12.4 || ^13.4 || ^14.0","typo3/cms-scheduler":"^11.5 || ^12.4 || ^13.4 || ^14.0"},"require-dev":{"phpunit/phpunit":"^10.5 || ^11.0"},"scripts":{"lint":"find Classes Configuration Tests -name '*.php' -print0 | xargs -0 -n1 php -l","test":"phpunit --configuration phpunit.xml.dist"},"support":{"issues":"https://github.com/70ayush-dev/typo3-crm-integration/issues","source":"https://github.com/70ayush-dev/typo3-crm-integration"},"type":"typo3-cms-extension"}
+{
+  "authors": [
+    {
+      "homepage": "https://ayush404.in",
+      "name": "Ayush Singh"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Ayush404\\Typo3CrmIntegration\\": "Classes/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Ayush404\\Typo3CrmIntegration\\Tests\\": "Tests/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "typo3/class-alias-loader": true,
+      "typo3/cms-composer-installers": true
+    }
+  },
+  "description": "TYPO3 CRM integration (CRM-Schnittstelle) example extension: sync form leads to a generic REST CRM (HubSpot / Salesforce patterns), HMAC-verified webhooks, scheduler retry queue. GDPR-conscious: consent gate, no secrets in code, no PII in logs.",
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "typo3_crm_integration"
+    }
+  },
+  "homepage": "https://ayush404.in/lab/typo3-crm-integration/",
+  "keywords": [
+    "typo3",
+    "typo3-cms-extension",
+    "crm",
+    "crm-integration",
+    "schnittstelle",
+    "hubspot",
+    "salesforce",
+    "webhook",
+    "lead-sync",
+    "gdpr"
+  ],
+  "license": "MIT",
+  "name": "ayush404/typo3-crm-integration",
+  "require": {
+    "php": "^8.1",
+    "psr/http-message": "^1.0 || ^2.0",
+    "psr/http-server-handler": "^1.0",
+    "psr/http-server-middleware": "^1.0",
+    "psr/log": "^1.1 || ^2.0 || ^3.0",
+    "typo3/cms-core": "^11.5 || ^12.4 || ^13.4 || ^14.0",
+    "typo3/cms-extbase": "^11.5 || ^12.4 || ^13.4 || ^14.0",
+    "typo3/cms-scheduler": "^11.5 || ^12.4 || ^13.4 || ^14.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0"
+  },
+  "scripts": {
+    "lint": "find Classes Configuration Tests -name '*.php' -print0 | xargs -0 -n1 php -l",
+    "test": "phpunit --configuration phpunit.xml.dist"
+  },
+  "support": {
+    "issues": "https://github.com/70ayush-dev/typo3-crm-integration/issues",
+    "source": "https://github.com/70ayush-dev/typo3-crm-integration"
+  },
+  "type": "typo3-cms-extension"
+}
